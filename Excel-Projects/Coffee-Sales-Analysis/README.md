@@ -1,28 +1,74 @@
-# Coffee Sales Analysis (Excel)
+# Coffee Sales Analysis | Microsoft Excel
 
-An Excel project analyzing coffee sales and presenting key information through a dashboard.
+## Project Overview
 
-## Tools
+This project analyzes coffee sales data using Microsoft Excel. The objective is to transform raw sales data into meaningful information through calculated metrics, PivotTables, and dashboard visualizations.
+
+The project focuses on understanding sales performance and presenting key metrics in an organized, easy-to-understand format.
+
+## Dataset Overview
+
+| Attribute | Details |
+|---|---|
+| Total Records | 149,116 |
+| Total Columns | 11 |
+| File Format | Excel |
+
+The dataset contains coffee sales transaction records used for analyzing sales performance.
+
+## Tools & Techniques
+
 - Microsoft Excel
-- Excel Tables and formulas
+- Excel Tables
+- Excel Formulas
 - PivotTables
-- Charts and dashboard layout
+- KPI Cards
+- Charts and Data Visualization
+- Dashboard Design
 
-## Dataset
-The workbook contains 149,116 data rows and 11 columns, excluding the header row.
+## Data Analysis
 
-## Analysis
-- Total sales calculation using quantity and unit price
+The analysis includes:
+
+1. **Sales Calculation:** Calculated total sales using quantity and unit price.
+2. **Data Summarization:** Used PivotTables to organize and summarize sales information.
+3. **KPI Development:** Created KPI cards to highlight important business metrics.
+4. **Data Visualization:** Developed charts to explore and compare sales performance.
+
+## Dashboard
+
+The Excel dashboard includes:
+
+- 4 KPI cards
+- 4 charts
 - PivotTable-based summaries
-- KPI cards
-- Charts for exploring sales performance
 
-The PivotTable grand total recorded during development is **698,812.33** (in the workbook's currency units).
+### Dashboard Preview
 
-## Files
-Add the final workbook and dashboard screenshot here. Update names if your files use different filenames:
-- `Coffee_Sales.xlsx`
-- `Dashboard.png`
+![Coffee Sales Dashboard](./Dashboard.png)
 
-## Review
-Open the workbook, inspect the source data and PivotTables, then review the dashboard sheet.
+## Key Metric
+
+The recorded PivotTable grand total during project development was **698,812.33**.
+
+## Project Files
+
+| File | Description |
+|---|---|
+| `Coffee Shop Sales Project.xlsx` | Excel workbook containing the dataset, analysis, and dashboard |
+| `Dashboard.png` | Dashboard screenshot |
+
+## Learning Outcomes
+
+- Working with large datasets in Excel.
+- Applying formulas to calculate business metrics.
+- Summarizing data using PivotTables.
+- Developing KPI-based dashboards.
+- Presenting analytical information through charts and visualizations.
+
+## How to Explore
+
+1. Download the Excel workbook from this repository.
+2. Open it using Microsoft Excel.
+3. Explore the source data and PivotTables.
+4. Navigate to the dashboard sheet to review the visual analysis.
